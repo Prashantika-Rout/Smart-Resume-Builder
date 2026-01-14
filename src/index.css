@@ -1,0 +1,25 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full height layout */
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: #f9fafb;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* ROOT FLEX FIX (THIS FIXES FOOTER ISSUE) */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

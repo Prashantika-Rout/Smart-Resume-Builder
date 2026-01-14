@@ -1,0 +1,280 @@
+/* =========================
+   ROOT
+========================= */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+.edit-template {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* =========================
+   LEFT PANEL (SECTIONS)
+========================= */
+.left-panel {
+  width: 220px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.left-panel button {
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #f8fafc;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.25s ease;
+}
+
+.left-panel button:hover {
+  background: #2563eb;
+  color: #ffffff;
+  transform: translateX(6px);
+}
+
+/* =========================
+   MIDDLE PANEL (FORM)
+========================= */
+.middle-panel {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.middle-panel input,
+.middle-panel textarea,
+.middle-panel select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.middle-panel textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.middle-panel input:focus,
+.middle-panel textarea:focus,
+.middle-panel select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.12);
+}
+
+/* =========================
+   PHOTO TOGGLE
+========================= */
+.photo-toggle {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.photo-toggle label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* File input styling */
+.file-label {
+  display: inline-block;
+  background: #2563eb;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+}
+
+/* =========================
+   REPEATABLE FIELDS
+========================= */
+.repeat-field {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.repeat-field input {
+  flex: 1;
+}
+
+.repeat-field button {
+  background: #ef4444;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.middle-panel > button {
+  width: fit-content;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* =========================
+   RIGHT PANEL (PREVIEW)
+========================= */
+.right-panel {
+  width: 360px;
+}
+
+.resume-preview {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 20px;
+}
+
+/* Profile Photo */
+.preview-photo {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #2563eb;
+  margin-bottom: 12px;
+}
+
+/* Text Styling */
+.resume-preview h2 {
+  margin: 8px 0;
+  font-size: 22px;
+  color: #0f172a;
+}
+
+.resume-preview h3 {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #2563eb;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 4px;
+}
+
+.resume-preview p {
+  font-size: 13px;
+  color: #475569;
+  margin: 4px 0;
+}
+
+.resume-preview ul {
+  padding-left: 18px;
+  margin: 6px 0;
+}
+
+.resume-preview li {
+  font-size: 13px;
+  color: #334155;
+  margin-bottom: 4px;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+.download-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.back-btn {
+  width: 100%;
+  margin-top: 10px;
+  background: #e5e7eb;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: #1f2937;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1024px) {
+  .edit-template {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .left-panel button {
+    white-space: nowrap;
+  }
+
+  .right-panel {
+    width: 100%;
+  }
+
+  .resume-preview {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .middle-panel,
+  .resume-preview {
+    padding: 16px;
+  }
+
+  .preview-photo {
+    width: 70px;
+    height: 70px;
+  }
+}

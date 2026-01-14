@@ -1,0 +1,173 @@
+/* Container */
+.template-selection {
+  max-width: 1100px;
+  margin: 56px auto;
+  padding: 28px 18px;
+  text-align: center;
+}
+
+/* Title */
+.template-selection h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+/* Category Buttons */
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 26px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 10px 18px;
+  border: 1px solid #dbeafe;
+  background: white;
+  color: #2563eb;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.04);
+}
+
+.category-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.08);
+}
+
+.category-btn.active {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.18);
+}
+
+/* Templates grid (responsive) */
+.template-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+/* Card */
+.template-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border 0.22s;
+  box-shadow: 0 4px 12px rgba(12, 20, 40, 0.04);
+  border: 1px solid rgba(15, 23, 42, 0.02);
+  overflow: hidden;
+}
+
+/* Card hover */
+.template-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(37, 99, 235, 0.12);
+}
+
+/* Thumbnail wrapper */
+.template-thumb {
+  width: 100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 6px 0;
+}
+
+/* Image */
+.template-img {
+  width: 140px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #f3f4f6;
+  box-shadow: 0 6px 18px rgba(12, 20, 40, 0.06);
+}
+
+/* Name */
+.template-name {
+  margin-top: 12px;
+  font-weight: 700;
+  color: #111827;
+  font-size: 1rem;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+/* Actions wrapper (icon-only buttons) */
+.template-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* Circular icon buttons */
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  color: white;
+  text-decoration: none; /* for <a> */
+}
+
+/* Hover lift */
+.icon-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Edit button (blue gradient) */
+.edit-btn {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.18);
+}
+
+/* Download button (green gradient) */
+.download-btn {
+  background: linear-gradient(135deg, #10b981, #059669);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.18);
+}
+
+/* Icon size */
+.icon {
+  font-size: 16px;
+}
+
+/* Small screens: stack cards full width and shrink icons */
+@media (max-width: 600px) {
+  .template-list {
+    grid-template-columns: 1fr;
+  }
+
+  .template-img {
+    width: 180px;
+    height: 240px;
+  }
+
+  .icon-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+  }
+}
+
